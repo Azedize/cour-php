@@ -1,0 +1,182 @@
+[
+  {
+    "code": "C01",
+    "nom": "RASMUS",
+    "prenom": "Lerdorf",
+    "sexe": "M",
+    "langues": "Français,Espagnol",
+    "specialite": "Informatique",
+    "note": 17
+  },
+  {
+    "code": "C02",
+    "nom": "ALAMI",
+    "prenom": "Ahmed",
+    "sexe": "M",
+    "langues": "Arabe,Anglais",
+    "specialite": "Cybersécurité",
+    "note": 18
+  },
+  {
+    "code": "C03",
+    "nom": "OUAHABI",
+    "prenom": "Sara",
+    "sexe": "F",
+    "langues": "Français,Anglais",
+    "specialite": "Logistique",
+    "note": 14
+  },
+  {
+    "code": "C04",
+    "nom": "BENALI",
+    "prenom": "Youssef",
+    "sexe": "M",
+    "langues": "Arabe,Français",
+    "specialite": "Informatique",
+    "note": 15.5
+  },
+  {
+    "code": "C05",
+    "nom": "EL AMRANI",
+    "prenom": "Salma",
+    "sexe": "F",
+    "langues": "Français,Anglais,Espagnol",
+    "specialite": "Télécommunication",
+    "note": 16
+  },
+  {
+    "code": "C06",
+    "nom": "CHRAIBI",
+    "prenom": "Maya",
+    "sexe": "F",
+    "langues": "Arabe,Anglais",
+    "specialite": "Cybersécurité",
+    "note": 17.5
+  },
+  {
+    "code": "C07",
+    "nom": "ALAOUI",
+    "prenom": "Hamza",
+    "sexe": "M",
+    "langues": "Arabe,Français,Anglais",
+    "specialite": "Logistique",
+    "note": 13
+  },
+  {
+    "code": "C08",
+    "nom": "EL IDRISSI",
+    "prenom": "Adam",
+    "sexe": "M",
+    "langues": "Français,Anglais",
+    "specialite": "Informatique",
+    "note": 16.5
+  },
+  {
+    "code": "C09",
+    "nom": "TAZI",
+    "prenom": "Nadia",
+    "sexe": "F",
+    "langues": "Arabe,Français",
+    "specialite": "Télécommunication",
+    "note": 15
+  },
+  {
+    "code": "C10",
+    "nom": "BERRADA",
+    "prenom": "Mehdi",
+    "sexe": "M",
+    "langues": "Arabe,Anglais",
+    "specialite": "Cybersécurité",
+    "note": 14.5
+  },
+  {
+    "code": "C11",
+    "nom": "FASSI",
+    "prenom": "Kenza",
+    "sexe": "F",
+    "langues": "Français,Espagnol",
+    "specialite": "Logistique",
+    "note": 16
+  },
+  {
+    "code": "C12",
+    "nom": "MANSOURI",
+    "prenom": "Omar",
+    "sexe": "M",
+    "langues": "Arabe,Français,Anglais",
+    "specialite": "Informatique",
+    "note": 18.5
+  },
+  {
+    "code": "C13",
+    "nom": "ZOUHRI",
+    "prenom": "Inès",
+    "sexe": "F",
+    "langues": "Français,Anglais",
+    "specialite": "Télécommunication",
+    "note": 12.5
+  },
+  {
+    "code": "C14",
+    "nom": "SAIDI",
+    "prenom": "Karim",
+    "sexe": "M",
+    "langues": "Arabe,Anglais",
+    "specialite": "Cybersécurité",
+    "note": 15
+  },
+  {
+    "code": "C15",
+    "nom": "HASSANI",
+    "prenom": "Lina",
+    "sexe": "F",
+    "langues": "Arabe,Français",
+    "specialite": "Logistique",
+    "note": 17
+  },
+  {
+    "code": "C16",
+    "nom": "KARIM",
+    "prenom": "Anass",
+    "sexe": "M",
+    "langues": "Français,Anglais,Espagnol",
+    "specialite": "Informatique",
+    "note": 14
+  },
+  {
+    "code": "C17",
+    "nom": "DOUKKALI",
+    "prenom": "Yasmine",
+    "sexe": "F",
+    "langues": "Arabe,Anglais",
+    "specialite": "Télécommunication",
+    "note": 16.5
+  },
+  {
+    "code": "C18",
+    "nom": "LAHLOU",
+    "prenom": "Tariq",
+    "sexe": "M",
+    "langues": "Arabe,Français",
+    "specialite": "Cybersécurité",
+    "note": 13.5
+  },
+  {
+    "code": "C19",
+    "nom": "SLIMANI",
+    "prenom": "Hanae",
+    "sexe": "F",
+    "langues": "Français,Espagnol",
+    "specialite": "Logistique",
+    "note": 15.5
+  },
+  {
+    "code": "C20",
+    "nom": "MOKHTARI",
+    "prenom": "Rayan",
+    "sexe": "M",
+    "langues": "Arabe,Français,Anglais",
+    "specialite": "Informatique",
+    "note": 17.5
+  }
+]

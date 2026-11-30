@@ -1,0 +1,10 @@
+1;Azedine;chentouf
+2;saad;srati
+3;anss;talli
+4;ahmed; talbi
+5;el amrani;salma
+6;benali;youssef
+7;ouazzani;imane
+8;alaoui;hamza
+9;chraibi;maya
+10;el idrissi;adam
